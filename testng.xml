@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Playwright Test Suite" parallel="methods" thread-count="2">
+
+    <listeners>
+        <listener class-name="com.framework.listeners.TestListener" />
+    </listeners>
+
+    <test name="Login Tests">
+        <!-- Passing browser and headless parameters to BaseTest -->
+        <parameter name="browser" value="chromium" />
+        <parameter name="headless" value="true" />
+        
+        <classes>
+            <class name="com.framework.tests.LoginTest" />
+        </classes>
+    </test>
+
+</suite>
